@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Luxusss — Viajes de Lujo a tu Alcance | Directorio VIP de Hoteles</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Tipografía Editorial Serif & Sans Limpia + Fuentes del Logo Oficial -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Fredoka:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navyDeep: '#07162B',
+            navyRoyal: '#0D2546',
+            oceanBlue: '#1D8FE1',
+            cyanGlow: '#22D3EE',
+            amberGold: '#F59E0B',
+            amberWarm: '#D97706',
+            ivory: '#FAF8F5',
+            sandLight: '#F3EFE8',
+            stoneBorder: '#E5E0D8',
+            charcoal: '#07162B',
+            slateWarm: '#5A6475',
+            champagne: '#F59E0B',
+            bronzeGold: '#D97706',
+            sageEmerald: '#1D8FE1'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', '"Cormorant Garamond"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            brandDisplay: ['"Fredoka"', 'sans-serif'],
+            brandScript: ['"Cinzel Decorative"', 'serif']
+          },
+          boxShadow: {
+            'editorial': '0 18px 45px -12px rgba(7, 22, 43, 0.10)',
+            'editorial-hover': '0 26px 55px -12px rgba(7, 22, 43, 0.16)',
+            'floating-bar': '0 22px 50px -10px rgba(7, 22, 43, 0.18)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-ivory: #FAF8F5;
+      --border-stone: #E5E0D8;
+      --text-charcoal: #07162B;
+      --text-muted: #5A6475;
+    }
+
+    body {
+      background-color: var(--bg-ivory);
+      color: var(--text-charcoal);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .boutique-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border-stone);
+      transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .boutique-card:hover {
+      transform: translateY(-5px);
+      border-color: #F59E0B;
+      box-shadow: 0 24px 48px -12px rgba(7, 22, 43, 0.15);
+    }
+
+    .btn-champagne {
+      background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+      color: #07162B;
+      font-weight: 700;
+      box-shadow: 0 10px 24px -4px rgba(245, 158, 11, 0.4);
+      transition: all 0.25s ease;
+    }
+    .btn-champagne:hover {
+      filter: brightness(1.06);
+      transform: translateY(-2px);
+    }
+
+    .btn-editorial-outline {
+      background-color: #FFFFFF;
+      border: 1px solid #D5CEC2;
+      color: #07162B;
+      font-weight: 600;
+      transition: all 0.25s ease;
+    }
+    .btn-editorial-outline:hover {
+      border-color: #1D8FE1;
+      color: #1D8FE1;
+    }
+
+    .official-logo-badge {
+      background: radial-gradient(circle at 35% 30%, #0F284D 0%, #050E1C 100%);
+      border: 1.5px solid rgba(245, 158, 11, 0.65);
+      box-shadow: 0 8px 20px rgba(7, 22, 43, 0.28);
+    }
+
+    .editorial-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, #1D8FE1 50%, transparent 100%);
+    }
+  </style>
+</head>
+<body class="antialiased pb-20 md:pb-0">
+
+  <!-- =====================================================================
+       1. CABECERA CORPORATIVA CON IDENTIDAD DEL LOGO OFICIAL
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-navyDeep/95 backdrop-blur-md text-white border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#inicio" class="flex items-center gap-3.5 group">
+        <div class="official-logo-badge w-12 h-12 rounded-xl flex items-center justify-center p-1 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+          <svg viewBox="0 0 220 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(22, 22)">
+              <path d="M 6 38 C 6 12, 68 12, 68 38 C 58 34, 48 34, 37 38 C 26 34, 16 34, 6 38 Z" fill="#22D3EE" />
+              <line x1="8" y1="38" x2="37" y2="75" stroke="#22D3EE" stroke-width="3" />
+              <line x1="37" y1="38" x2="37" y2="75" stroke="#22D3EE" stroke-width="3" />
+              <line x1="66" y1="38" x2="37" y2="75" stroke="#22D3EE" stroke-width="3" />
+            </g>
+            <g fill="#25368A">
+              <path d="M 114 102 Q 112 72 121 44 L 128 45 Q 121 73 124 102 Z" />
+              <path d="M 124 44 C 106 32, 92 38, 86 48 C 98 44, 110 44, 124 44 Z" />
+              <path d="M 124 44 C 142 26, 158 30, 164 40 C 150 38, 138 40, 124 44 Z" />
+            </g>
+            <path d="M 32 96 Q 68 96, 104 104 Q 146 112, 188 96 A 78 76 0 0 1 32 96 Z" fill="#1D8FE1" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-brandDisplay text-lg sm:text-xl font-bold text-amberGold tracking-wide block leading-none">TRAVEL LUXUSSS</span>
+          <span class="font-brandScript text-[11px] sm:text-xs text-cyanGlow font-bold tracking-wider">La Alegría de viajar</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-xs sm:text-sm font-semibold text-white/85">
+        <a href="#buscador-hoteles" class="hover:text-cyanGlow transition-colors">Buscador de Hoteles</a>
+        <a href="#promociones-paquetes" class="hover:text-amberGold transition-colors">Paquetes y Promociones</a>
+        <a href="#revista-oficial" class="hover:text-cyanGlow transition-colors">Revista Diciembre 2026</a>
+      </nav>
+
+      <button onclick="openWhatsAppSafe('Hola Travel Luxusss, soy socio y deseo asesoría personalizada para mi próximo viaje.')" class="px-4 sm:px-5 py-2.5 rounded-full btn-champagne text-xs sm:text-sm flex items-center gap-2">
+        <i class="ph-fill ph-whatsapp-logo text-base"></i>
+        <span>Asesoría Personalizada</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       2. HERO SÓLIDO DE AGENCIA DE VIAJES DE LUJO
+       ===================================================================== -->
+  <section id="inicio" class="bg-navyDeep text-white pt-6 pb-16 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="relative rounded-[2rem] overflow-hidden min-h-[450px] sm:min-h-[500px] flex items-center border border-white/15 shadow-2xl">
+        <img 
+          src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=85" 
+          alt="Viajes de lujo Travel Luxusss"
+          class="absolute inset-0 w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#07162B]/95 via-[#07162B]/75 to-[#07162B]/35"></div>
+
+        <div class="relative z-10 max-w-2xl px-6 sm:px-12 py-12">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-cyanGlow/40 text-cyanGlow text-xs font-semibold tracking-wide mb-5">
+            <span class="w-2 h-2 rounded-full bg-amberGold animate-pulse"></span>
+            <span>Agencia de Viajes & Convenios Hoteleros Exclusivos</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.1] tracking-tight">
+            EL PLACER DE VIAJAR <br />
+            <span class="italic font-normal text-amberGold">CON BENEFICIOS ÚNICOS</span>
+          </h1>
+
+          <p class="mt-4 text-sm sm:text-base text-white/85 max-w-xl leading-relaxed">
+            Disfruta de tarifas preferenciales en más de 168 hoteles aliados en Ecuador, destinos internacionales y paquetes diseñados a tu medida con respaldo total.
+          </p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-3.5">
+            <a href="#promociones-paquetes" class="px-6 py-3.5 rounded-full btn-champagne text-xs sm:text-sm">
+              Ver Paquetes y Promociones
+            </a>
+            <a href="#buscador-hoteles" class="px-6 py-3.5 rounded-full bg-cyanGlow/15 hover:bg-cyanGlow/25 border border-cyanGlow/50 text-white font-semibold text-xs sm:text-sm transition-all">
+              Buscar Hotel Aliado
+            </a>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-white/15 grid grid-cols-3 gap-4 max-w-md text-left">
+            <div>
+              <span class="font-serif text-xl sm:text-2xl font-bold text-amberGold block">168+</span>
+              <span class="text-[11px] text-white/70">Hoteles en Ecuador</span>
+            </div>
+            <div>
+              <span class="font-serif text-xl sm:text-2xl font-bold text-cyanGlow block">10</span>
+              <span class="text-[11px] text-white/70">Cadenas Internacionales</span>
+            </div>
+            <div>
+              <span class="font-serif text-xl sm:text-2xl font-bold text-white block">100%</span>
+              <span class="text-[11px] text-white/70">Atención Personalizada</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       3. BUSCADOR COMPACTO BAJO DEMANDA (CERO LISTAS OCUPANDO ESPACIO)
+       ===================================================================== -->
+  <section id="buscador-hoteles" class="py-10 -mt-8 relative z-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-[1.75rem] p-6 sm:p-8 border border-stoneBorder shadow-floating-bar">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-stoneBorder">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-oceanBlue block">Convenios Hoteleros Exclusivos</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navyDeep mt-1">
+              Buscador de <span class="italic font-normal text-amberWarm">Hoteles Aliados</span>
+            </h2>
+          </div>
+
+          <div class="inline-flex p-1 rounded-xl bg-ivory border border-stoneBorder self-start">
+            <button id="btnModeEcuador" onclick="switchDirectoryMode('ecuador')" class="px-4 py-2 rounded-lg text-xs font-bold bg-navyDeep text-white transition-all">
+              🇪🇨 Ecuador (168)
+            </button>
+            <button id="btnModeWorld" onclick="switchDirectoryMode('world')" class="px-4 py-2 rounded-lg text-xs font-semibold text-slateWarm hover:text-navyDeep transition-all">
+              🌍 Destinos Internacionales
+            </button>
+          </div>
+        </div>
+
+        <!-- Controles en una sola línea -->
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3 items-end">
+          <div id="ecRegWrap" class="lg:col-span-3">
+            <label class="block text-[10px] font-bold uppercase tracking-wider text-slateWarm mb-1">Región</label>
+            <select id="ecRegionSelect" onchange="onEcuadorRegionSelect()" class="w-full bg-ivory border border-stoneBorder rounded-xl px-3.5 py-3 text-xs sm:text-sm font-semibold text-navyDeep focus:outline-none focus:border-oceanBlue">
+              <option value="">Selecciona Región...</option>
+              <option value="ALL">Todas las Regiones (168)</option>
+              <option value="Sierra">🏔️ Sierra (72)</option>
+              <option value="Costa">🏖️ Costa (58)</option>
+              <option value="Amazonía">🌿 Amazonía (21)</option>
+              <option value="Galápagos">🐢 Galápagos (16)</option>
+            </select>
+          </div>
+
+          <div id="ecProvWrap" class="lg:col-span-3">
+            <label class="block text-[10px] font-bold uppercase tracking-wider text-slateWarm mb-1">Provincia (A–Z)</label>
+            <select id="ecProvinceSelect" onchange="updateDirectoryView()" class="w-full bg-ivory border border-stoneBorder rounded-xl px-3.5 py-3 text-xs sm:text-sm font-semibold text-navyDeep focus:outline-none focus:border-oceanBlue">
+              <option value="ALL">Todas las Provincias</option>
+            </select>
+          </div>
+
+          <div id="wdCountryWrap" class="hidden lg:col-span-6">
+            <label class="block text-[10px] font-bold uppercase tracking-wider text-slateWarm mb-1">País / Destino Internacional</label>
+            <select id="worldCountrySelect" onchange="updateDirectoryView()" class="w-full bg-ivory border border-stoneBorder rounded-xl px-3.5 py-3 text-xs sm:text-sm font-semibold text-navyDeep focus:outline-none focus:border-oceanBlue">
+              <option value="">Selecciona País...</option>
+              <option value="ALL">Todos los Destinos Internacionales</option>
+              <option value="Panamá">🇵🇦 Panamá (9 Hoteles Directos)</option>
+              <option value="Colombia">🇨🇴 Colombia</option>
+              <option value="Perú">🇵🇪 Perú</option>
+              <option value="Estados Unidos">🇺🇸 Estados Unidos</option>
+              <option value="México">🇲🇽 México</option>
+              <option value="República Dominicana">🇩🇴 República Dominicana</option>
+              <option value="Brasil">🇧🇷 Brasil</option>
+              <option value="Argentina">🇦🇷 Argentina</option>
+              <option value="España">🇪🇸 España</option>
+            </select>
+          </div>
+
+          <div class="lg:col-span-4">
+            <label class="block text-[10px] font-bold uppercase tracking-wider text-slateWarm mb-1">Nombre del Hotel o Ciudad</label>
+            <input id="hotelKeywordInput" oninput="updateDirectoryView()" type="text" placeholder="Ej. Cuenca, Manta, Quito, Panamá..." class="w-full bg-ivory border border-stoneBorder rounded-xl px-3.5 py-3 text-xs sm:text-sm font-medium focus:outline-none focus:border-oceanBlue" />
+          </div>
+
+          <div class="lg:col-span-2">
+            <button onclick="forceShowAllDirectory()" class="w-full py-3 px-4 rounded-xl btn-champagne text-xs sm:text-sm">
+              Buscar
+            </button>
+          </div>
+        </div>
+
+        <!-- Accesos Rápidos -->
+        <div class="mt-4 pt-4 border-t border-stoneBorder/70 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="text-slateWarm font-semibold mr-1">Búsqueda rápida:</span>
+            <button onclick="quickDirectoryFilter('ecuador','Sierra')" class="px-3 py-1 rounded-full bg-ivory hover:bg-navyDeep hover:text-white border border-stoneBorder font-semibold transition-colors">Sierra</button>
+            <button onclick="quickDirectoryFilter('ecuador','Costa')" class="px-3 py-1 rounded-full bg-ivory hover:bg-navyDeep hover:text-white border border-stoneBorder font-semibold transition-colors">Costa</button>
+            <button onclick="quickDirectoryFilter('ecuador','Amazonía')" class="px-3 py-1 rounded-full bg-ivory hover:bg-navyDeep hover:text-white border border-stoneBorder font-semibold transition-colors">Amazonía</button>
+            <button onclick="quickDirectoryFilter('ecuador','Galápagos')" class="px-3 py-1 rounded-full bg-ivory hover:bg-navyDeep hover:text-white border border-stoneBorder font-semibold transition-colors">Galápagos</button>
+            <button onclick="quickDirectoryFilter('world','Panamá')" class="px-3 py-1 rounded-full bg-ivory hover:bg-navyDeep hover:text-white border border-stoneBorder font-semibold transition-colors">Panamá</button>
+          </div>
+          <button id="btnClearDirectory" onclick="resetActiveDirectoryFilters()" class="hidden text-oceanBlue hover:underline font-bold">
+            ✕ Ocultar resultados
+          </button>
+        </div>
+
+        <!-- Panel de Resultados Bajo Demanda (Oculto hasta que el usuario busque) -->
+        <div id="directoryResultsPanel" class="hidden mt-6 pt-6 border-t border-stoneBorder space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 id="resultsHeading" class="font-serif text-lg sm:text-xl font-bold text-navyDeep">Resultados encontrados</h3>
+            <button onclick="resetActiveDirectoryFilters()" class="px-3.5 py-1.5 rounded-lg border border-stoneBorder text-xs font-semibold text-slateWarm hover:text-navyDeep">
+              Contraer lista
+            </button>
+          </div>
+          <div id="alliedHotelsCardsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 max-h-[540px] overflow-y-auto pr-1"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4. PROMOCIONES DE DESTINOS (PROTAGONISTAS INMEDIATAS)
+       ===================================================================== -->
+  <section id="promociones-paquetes" class="py-12 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-oceanBlue">
+            <i class="ph-fill ph-instagram-logo text-amberGold text-base"></i>
+            Selección Especial • @travel_luxusss
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-navyDeep mt-2">
+            Paquetes & <span class="italic font-normal text-amberWarm">Promociones Destacadas</span>
+          </h2>
+        </div>
+        <p class="text-slateWarm text-sm sm:text-base max-w-md">
+          Salidas confirmadas desde Quito y Guayaquil con tarifas preferenciales para nuestros socios y clientes.
+        </p>
+      </div>
+
+      <div id="curatedExperiencesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+    </div>
+  </section>
+
+  <!-- Separador Ornamental -->
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="editorial-divider"></div>
+  </div>
+
+  <!-- =====================================================================
+       5. SECCIÓN: REVISTA OFICIAL TRAVEL LUXUSSS (FLIPBOOK DOBLE PÁGINA)
+       ===================================================================== -->
+  <section id="revista-oficial" class="py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-sandLight rounded-[2rem] p-6 sm:p-10 lg:p-12 border border-champagne/45 shadow-editorial relative overflow-hidden">
+        
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-bronzeGold">
+              EDICIÓN INTERNACIONAL • DICIEMBRE 2026
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal mt-1.5 leading-tight">
+              Revista Digital <span class="italic font-normal text-bronzeGold">Travel Luxusss</span>
+            </h2>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5">
+            <select id="inlineMagPageSelect" onchange="goToInlineMagPage(Number(this.value))" class="bg-white border border-stoneBorder rounded-xl px-3.5 py-2.5 text-xs sm:text-sm font-semibold text-charcoal focus:outline-none focus:border-champagne"></select>
+            <a href="https://travelluxusss.com/revista-diciembre" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl btn-editorial-outline text-xs sm:text-sm flex items-center gap-1.5">
+              <span>Ver Flipbook Completo</span>
+              <i class="ph-bold ph-arrow-up-right"></i>
+            </a>
+            <button onclick="openWhatsAppSafe('Hola Travel Luxusss, solicito el archivo PDF completo de la Revista Edición Diciembre 2026.')" class="px-5 py-2.5 rounded-xl btn-champagne text-xs sm:text-sm flex items-center gap-2">
+              <i class="ph-fill ph-whatsapp-logo text-base"></i>
+              <span>Solicitar PDF</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Visor Flipbook Encuadernado con Pliego de Doble Página -->
+        <div class="bg-[#1C222D] rounded-3xl p-4 sm:p-7 shadow-2xl">
+          <div class="flex items-center justify-between text-white/80 text-xs pb-3 px-1">
+            <span class="font-bold tracking-widest uppercase text-[#F3D99B]">TRAVEL LUXUSSS • ESPECIAL DE VIAJES: EL MUNDO POR AGUA</span>
+            <span id="inlineMagPageIndicator" class="font-mono bg-white/10 px-3 py-1 rounded-full">Pág. 01 • Portada (1 de 14)</span>
+          </div>
+
+          <div id="inlineMagSpreadContainer" class="rounded-2xl overflow-hidden bg-ivory min-h-[460px] shadow-xl relative">
+            <!-- Renderizado dinámico de pliego abierto -->
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-white/15 flex flex-wrap items-center justify-between gap-4">
+            <button id="btnInlineMagPrev" onclick="stepInlineMagPage(-1)" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold flex items-center gap-2 disabled:opacity-35">
+              <i class="ph-bold ph-caret-left"></i>
+              <span>Hoja Anterior</span>
+            </button>
+
+            <div id="inlineMagDots" class="hidden md:flex items-center gap-1.5"></div>
+
+            <button id="btnInlineMagNext" onclick="stepInlineMagPage(1)" class="px-5 py-2.5 rounded-xl btn-champagne text-xs sm:text-sm flex items-center gap-2 disabled:opacity-35">
+              <span>Hoja Siguiente</span>
+              <i class="ph-bold ph-caret-right"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       6. FOOTER EDITORIAL CON LOGO OFICIAL REAL
+       ===================================================================== -->
+  <footer class="bg-sandLight pt-16 pb-24 md:pb-12 text-slateWarm border-t border-stoneBorder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-stoneBorder">
+        
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3.5">
+            <div class="official-logo-badge w-12 h-12 rounded-xl flex items-center justify-center p-1 flex-shrink-0">
+              <svg viewBox="0 0 220 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <g transform="translate(22, 22)">
+                  <path d="M 6 38 C 6 12, 68 12, 68 38 C 58 34, 48 34, 37 38 C 26 34, 16 34, 6 38 Z" fill="#22D3EE" />
+                  <line x1="8" y1="38" x2="37" y2="75" stroke="#22D3EE" stroke-width="3" />
+                  <line x1="37" y1="38" x2="37" y2="75" stroke="#22D3EE" stroke-width="3" />
+                  <line x1="66" y1="38" x2="37" y2="75" stroke="#22D3EE" stroke-width="3" />
+                </g>
+                <g fill="#25368A">
+                  <path d="M 114 102 Q 112 72 121 44 L 128 45 Q 121 73 124 102 Z" />
+                  <path d="M 124 44 C 106 32, 92 38, 86 48 C 98 44, 110 44, 124 44 Z" />
+                  <path d="M 124 44 C 142 26, 158 30, 164 40 C 150 38, 138 40, 124 44 Z" />
+                </g>
+                <path d="M 32 96 Q 68 96, 104 104 Q 146 112, 188 96 A 78 76 0 0 1 32 96 Z" fill="#1D8FE1" />
+              </svg>
+            </div>
+            <div>
+              <span class="font-brandDisplay text-lg font-bold text-[#F59E0B] tracking-wide block">TRAVEL LUXUSSS</span>
+              <span class="font-brandScript text-xs text-[#177896] font-bold tracking-wider">La Alegría de viajar</span>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm leading-relaxed max-w-sm">
+            Red exclusiva de alojamiento, convenios hoteleros y experiencias diseñadas a medida para nuestros socios en Ecuador y el mundo.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="font-serif text-lg font-bold text-charcoal">Navegación</h4>
+          <ul class="space-y-2 text-xs sm:text-sm">
+            <li><button onclick="jumpToDirectoryMode('ecuador')" class="hover:text-bronzeGold transition-colors">Hoteles en Ecuador</button></li>
+            <li><button onclick="jumpToDirectoryMode('world')" class="hover:text-bronzeGold transition-colors">Destinos del Mundo</button></li>
+            <li><a href="#promociones-paquetes" class="hover:text-bronzeGold transition-colors">Promociones de Paquetes</a></li>
+            <li><a href="#revista-oficial" class="hover:text-bronzeGold transition-colors">Revista Diciembre 2026</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 space-y-3">
+          <h4 class="font-serif text-lg font-bold text-charcoal">Travel Luxusss • Contacto</h4>
+          <ul class="space-y-2.5 text-xs sm:text-sm">
+            <li class="flex items-start gap-2.5">
+              <i class="ph-fill ph-map-pin text-champagne text-base mt-0.5 flex-shrink-0"></i>
+              <span>Av. 12 De Octubre y Colón - Edificio Boreal 4to piso Oficina 402</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="ph-fill ph-whatsapp-logo text-sageEmerald text-base flex-shrink-0"></i>
+              <span>+593 97 932 2341 / 0998050411</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="ph-fill ph-envelope-simple text-champagne text-base flex-shrink-0"></i>
+              <span>reservas@travelluxusss.com • www.travelluxusss.com</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slateWarm/80">
+        <p>© 2026 Travel Luxusss — La Alegría de viajar. Todos los derechos reservados.</p>
+        <p>Av. 12 De Octubre y Colón, Edif. Boreal Piso 4 Of. 402 • www.travelluxusss.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BARRA INFERIOR MÓVIL FIJA -->
+  <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-white/95 backdrop-blur-md border-t border-stoneBorder px-3 py-2 shadow-lg">
+    <div class="grid grid-cols-3 gap-2">
+      <button onclick="jumpToDirectoryMode('ecuador')" class="flex flex-col items-center justify-center py-1.5 rounded-xl bg-ivory text-charcoal text-[11px] font-semibold">
+        <i class="ph ph-map-pin-area text-base text-champagne mb-0.5"></i>
+        Hoteles Ecuador
+      </button>
+      <button onclick="jumpToDirectoryMode('world')" class="flex flex-col items-center justify-center py-1.5 rounded-xl bg-ivory text-charcoal text-[11px] font-semibold">
+        <i class="ph ph-globe-hemisphere-west text-base text-bronzeGold mb-0.5"></i>
+        Hoteles Mundo
+      </button>
+      <a href="https://wa.me/593979322341?text=Hola%20Travel%20Luxusss,%20solicito%20disponibilidad%20en%20un%20hotel%20aliado." target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center py-1.5 rounded-xl btn-champagne text-[11px] font-bold">
+        <i class="ph-fill ph-whatsapp-logo text-base mb-0.5"></i>
+        Reservas VIP
+      </a>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODALES INTERACTIVOS (ITINERARIOS + REVISTA)
+       ===================================================================== -->
+  
+  <!-- MODAL 1: ITINERARIO DE EXPERIENCIA CURADA (SIN PRECIOS) -->
+  <div id="itineraryModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/60 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto border border-stoneBorder shadow-2xl relative">
+      <button onclick="closeModal('itineraryModal')" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-white/95 border border-stoneBorder text-charcoal hover:text-bronzeGold flex items-center justify-center shadow-sm">
+        <i class="ph-bold ph-x text-lg"></i>
+      </button>
+      <div id="itineraryModalBody"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: VISOR DE REVISTA DIGITAL -->
+  <div id="magazineModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/65 backdrop-blur-sm">
+    <div class="bg-ivory rounded-3xl max-w-4xl w-full max-h-[92vh] overflow-y-auto p-6 sm:p-8 border border-champagne/50 shadow-2xl relative">
+      <button onclick="closeModal('magazineModal')" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white border border-stoneBorder text-charcoal hover:text-bronzeGold flex items-center justify-center">
+        <i class="ph-bold ph-x text-lg"></i>
+      </button>
+      <div id="magazineModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Notificación Toast -->
+  <div id="editorialToast" class="fixed top-24 right-4 z-50 hidden max-w-sm bg-white border-l-4 border-champagne px-4 py-3.5 rounded-2xl shadow-editorial text-xs sm:text-sm text-charcoal flex items-center gap-3 border border-stoneBorder">
+    <i class="ph-fill ph-check-circle text-sageEmerald text-xl flex-shrink-0"></i>
+    <span id="editorialToastMessage">Selección actualizada</span>
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT: BASE DE DATOS DE HOTELES (BAJO DEMANDA) Y FLIPBOOK
+       ===================================================================== -->
+  <script>
+    const WHATSAPP_PHONE = '593979322341';
+    const CONTACT_PHONES_LABEL = '+593 97 932 2341 / 0998050411';
+    const CONTACT_EMAIL = 'reservas@travelluxusss.com';
+    const CONTACT_ADDRESS = 'Av. 12 De Octubre y Colón - Edificio Boreal 4to piso Oficina 402';
+
+    function openWhatsAppSafe(msg) {
+      const url = `https://api.whatsapp.com/send?phone=${WHATSAPP_PHONE}&text=${encodeURIComponent(msg)}`;
+      let opened = false;
+      try {
+        const w = window.open(url, '_blank', 'noopener,noreferrer');
+        if (w) opened = true;
+      } catch (e) {}
+      if (!opened) {
+        try { window.top.location.href = url; } catch (e) {}
+      }
+      const body = document.getElementById('itineraryModalBody');
+      if (body) {
+        body.innerHTML = `
+          <div class="p-6 sm:p-8 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-sandLight text-bronzeGold text-xs font-bold">Contacto Directo WhatsApp • +593 97 932 2341</span>
+            <h3 class="font-serif text-2xl font-bold text-charcoal">Reservas VIP Travel Luxusss</h3>
+            <p class="text-xs sm:text-sm text-slateWarm">Tu consulta está lista. Si tu navegador bloqueó la apertura automática, pulsa <b>Abrir WhatsApp Directo</b> o copia el mensaje:</p>
+            <textarea id="waFallbackTextarea" rows="3" readonly class="w-full bg-ivory border border-stoneBorder rounded-2xl p-3.5 text-xs text-charcoal">${msg}</textarea>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <a href="${url}" target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-xl btn-champagne text-xs sm:text-sm flex items-center justify-center gap-2">
+                <i class="ph-fill ph-whatsapp-logo text-base"></i>
+                <span>Abrir WhatsApp Directo</span>
+              </a>
+              <button onclick="const t=document.getElementById('waFallbackTextarea');t.select();document.execCommand('copy');showToast('Mensaje copiado al portapapeles');" class="py-3 px-4 rounded-xl btn-editorial-outline text-xs sm:text-sm">
+                Copiar Mensaje
+              </button>
+            </div>
+          </div>
+        `;
+        const modal = document.getElementById('itineraryModal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+    }
+
+    // =========================================================================
+    // 4. BASE DE DATOS COMPLETA DE HOTELES Y PAQUETES (168 ECUADOR + PANAMÁ + CADENAS)
+    // =========================================================================
+    const EC_RAW = [
+      ['Flore Hotel Boutique','Sierra','Azuay','Cuenca',''],['Four Points by Sheraton','Sierra','Azuay','Cuenca',''],['Hostería Duran','Sierra','Azuay','Baños de Cuenca',''],['Nass Bed Breakfast','Sierra','Azuay','Cuenca',''],['Nass Boutique Casa Del Aguila','Sierra','Azuay','Cuenca',''],['Nass Casa Coronel','Sierra','Azuay','Cuenca',''],['Nass Central Garden','Sierra','Azuay','Cuenca',''],['Nass Loft Atahualpa','Sierra','Azuay','Cuenca',''],['Nass Pinar Del Lago','Sierra','Azuay','Cuenca',''],['Santiago Compostella','Sierra','Azuay','Cuenca',''],
+      ['Hotel Flor de Los Andes','Sierra','Carchi','Tulcán',''],['Lumar Hotel','Sierra','Carchi','Tulcán',''],
+      ['Hotel Casa Real','Sierra','Chimborazo','Riobamba',''],['La Andaluza Hostería','Sierra','Chimborazo','Riobamba',''],
+      ['Jacaranda Lodge','Sierra','Cotopaxi','La Maná',''],['Hotel Reec by Oro Verde','Sierra','Cotopaxi','Latacunga',''],['Hostería Surillal','Sierra','Cotopaxi','Salcedo',''],
+      ['Grand Hotel Americano Machala','Costa','El Oro','Machala',''],['Oro Verde Machala','Costa','El Oro','Machala',''],['REEC Machala by Oro Verde Hotels','Costa','El Oro','Machala',''],['Hillary Resort','Costa','El Oro','Santa Rosa',''],
+      ['Aquapark Surillal','Costa','Esmeraldas','Atacames',''],['Hotel Club del Sol','Costa','Esmeraldas','Atacames',''],['Hotel Costa Paraíso','Costa','Esmeraldas','Atacames',''],['Hotel El Marques','Costa','Esmeraldas','Atacames',''],['Hostal Fara','Costa','Esmeraldas','Cojimíes',''],['Hotel Crucero','Costa','Esmeraldas','Cojimíes',''],['Cabañas Don Vini','Costa','Esmeraldas','Isla Portete',''],['Hotel Punta Azul','Costa','Esmeraldas','Pedernales',''],['Quinta El Mamey','Costa','Esmeraldas','Río Verde',''],['Hostería El Acantilado','Costa','Esmeraldas','Same',''],['Conjunto Mediterraneo Ix','Costa','Esmeraldas','Tonsupa',''],['Conjunto Vacacional Terrazas De Iguazu','Costa','Esmeraldas','Tonsupa',''],['Departamento Santorini Blue','Costa','Esmeraldas','Tonsupa',''],['Hostería El Remanso','Costa','Esmeraldas','Tonsupa',''],['Hotel Caramba Hospedaje','Costa','Esmeraldas','Tonsupa',''],
+      ['Albermarle Hotel','Galápagos','Galápagos','Isla Isabela',''],['Hostal Paraíso de Isabela','Galápagos','Galápagos','Isla Isabela',''],['Isamar Hotel','Galápagos','Galápagos','Isla Isabela',''],['Mi Playa Galápagos','Galápagos','Galápagos','Isla Isabela',''],['Casa de Mi Sub','Galápagos','Galápagos','Isla San Cristóbal',''],['Galápagos Eco Friendly','Galápagos','Galápagos','Isla San Cristóbal',''],['Hotel Blue Marlin','Galápagos','Galápagos','Isla San Cristóbal',''],['Hotel Casa D\'Cristhy','Galápagos','Galápagos','Isla San Cristóbal',''],['Hotel Galápagos Sunset','Galápagos','Galápagos','Isla San Cristóbal',''],['Hotel Miconia','Galápagos','Galápagos','Isla San Cristóbal',''],['Cucuve Lodge Galápagos','Galápagos','Galápagos','Isla Santa Cruz',''],['Hotel Acacia Galápagos','Galápagos','Galápagos','Isla Santa Cruz',''],['Hotel España','Galápagos','Galápagos','Isla Santa Cruz',''],['Hotel Las Palmeras','Galápagos','Galápagos','Isla Santa Cruz',''],['Hotel Santa Fe Galápagos','Galápagos','Galápagos','Isla Santa Cruz',''],['Plaza Luna Suites','Galápagos','Galápagos','Isla Santa Cruz',''],
+      ['Hostería D Franco','Costa','Guayas','Bucay',''],['Hostería Luis Antonio','Costa','Guayas','Bucay',''],['Hotel La Mar','Costa','Guayas','General Villamil Playas',''],['Hotel Valerito','Costa','Guayas','General Villamil Playas',''],['Grand Hotel Guayaquil','Costa','Guayas','Guayaquil',''],['Luxva Hotel','Costa','Guayas','Guayaquil',''],['Palace Guayaquil','Costa','Guayas','Guayaquil',''],['Tryp by Wyndham','Costa','Guayas','Guayaquil',''],['Wyndham Garden','Costa','Guayas','Guayaquil',''],['Kaluz Hostería','Costa','Guayas','Naranjito',''],
+      ['Villa del Sol','Sierra','Imbabura','Ambuquí',''],['Pondo Wasi Lodge','Sierra','Imbabura','Angochagua',''],['Casa Semilla','Sierra','Imbabura','Cotacachi',''],['Hacienda Chorlavi','Sierra','Imbabura','Ibarra',''],['Hotel La Giralda','Sierra','Imbabura','Ibarra',''],['Hotel Montecarlo','Sierra','Imbabura','Ibarra',''],['Hotel Royal Rest','Sierra','Imbabura','Ibarra',''],['Mundo Verde Lodge','Sierra','Imbabura','Lita',''],['Hostal Doña Esther Otavalo','Sierra','Imbabura','Otavalo',''],['Hotel Otavalo','Sierra','Imbabura','Otavalo',''],['Hostería San Francisco','Sierra','Imbabura','Tumbabiro',''],
+      ['Hotel Libertador','Sierra','Loja','Loja',''],['Hotel Virgen Del Cisne','Sierra','Loja','Loja',''],['Hostería Mi Compadre','Sierra','Loja','Vilcabamba',''],['Hotel Vilcabamba','Sierra','Loja','Vilcabamba',''],
+      ['Hostería Sommag','Costa','Los Ríos','Quevedo',''],
+      ['Casa Hey Sol','Costa','Manabí','Bahía de Caráquez',''],['Hotel el Velero','Costa','Manabí','Crucita',''],['Casa vacacional Manta Beach','Costa','Manabí','Manta',''],['Hotel Hamilton','Costa','Manabí','Manta',''],['Hotel Mar Azul Manta','Costa','Manabí','Manta',''],['Hotel Oro Verde','Costa','Manabí','Manta',''],['Hotel Poseidon','Costa','Manabí','Manta',''],['Hotel Stella Blu','Costa','Manabí','Manta',''],['Hostería La Barquita','Costa','Manabí','Puerto López',''],['Hostería Mandala','Costa','Manabí','Puerto López',''],['Hotel Piedra Del Mar','Costa','Manabí','Puerto López',''],
+      ['Rio Vida Eco Lodge','Amazonía','Morona Santiago','Gualaquiza',''],['Amuntai Rainforest','Amazonía','Morona Santiago','Macas',''],
+      ['Cabañas Armonia Cotundo','Amazonía','Napo','Archidona',''],['Casa del Rio','Amazonía','Napo','Baeza',''],['Sumak Cabañas','Amazonía','Napo','Baeza',''],['Hamadryade Lodge','Amazonía','Napo','Misahuallí',''],['Hostería Río Napo Lodge','Amazonía','Napo','Misahuallí',''],['Hostería Suchipakari Lodge','Amazonía','Napo','Misahuallí',''],['Eden Lodge','Amazonía','Napo','Tena',''],['Hostería Cotococha Lodge','Amazonía','Napo','Tena',''],
+      ['Grand Hotel del Lago','Amazonía','Orellana','El Coca',''],
+      ['Hostería Altos del Pastaza','Amazonía','Pastaza','Mera',''],['Hostería Hachacaspi','Amazonía','Pastaza','Puyo',''],['Quinta La Toquilla','Amazonía','Pastaza','Puyo',''],['Sikwanka','Amazonía','Pastaza','Puyo',''],['Villa Blanca Puyo','Amazonía','Pastaza','Puyo',''],
+      ['Palumbo','Sierra','Pichincha','Cayambe',''],['El Encanto Resort','Sierra','Pichincha','Los Bancos',''],['Hostería Papagayo','Sierra','Pichincha','Machachi',''],['Casa en el aire Mindo','Sierra','Pichincha','Mindo',''],['Hostería El Camelo Mindo','Sierra','Pichincha','Mindo',''],['Hostería Mindo Glambird','Sierra','Pichincha','Mindo',''],['Hostería Monte Nebo','Sierra','Pichincha','Mindo',''],['Mindo Garden Hotel','Sierra','Pichincha','Mindo',''],['Serenity Lodge','Sierra','Pichincha','Mindo',''],['Cabañas La Cañita','Sierra','Pichincha','Pacto',''],['Piripe Lodge','Sierra','Pichincha','Pacto',''],['Quinta Santa Teresa','Sierra','Pichincha','Pacto',''],['Sachaguatusa','Sierra','Pichincha','Pacto',''],['The Garden House','Sierra','Pichincha','Pedro Vicente Maldonado',''],['Rincon de Puembo','Sierra','Pichincha','Puembo',''],['San Jose De Puembo','Sierra','Pichincha','Puembo',''],['Hacienda Turistica Niebli','Sierra','Pichincha','Pululahua',''],['Hostería la Pedregoza','Sierra','Pichincha','Pululahua',''],['Casa del Colibrí','Sierra','Pichincha','Quito',''],['Central Inn Quito Hotel','Sierra','Pichincha','Quito',''],['Chaupimundo Lodge','Sierra','Pichincha','Quito',''],['Hotel Holiday Inn Aeropuerto','Sierra','Pichincha','Quito',''],['Hotel Quito','Sierra','Pichincha','Quito',''],['Hotel Reina Isabel','Sierra','Pichincha','Quito',''],['La Quinta by Wyndham Quito','Sierra','Pichincha','Quito',''],['Mercure Alameda Quito','Sierra','Pichincha','Quito',''],['Swissotel','Sierra','Pichincha','Quito',''],['Wyndham Garden Quito','Sierra','Pichincha','Quito',''],['Wyndham Quito Aeropuerto','Sierra','Pichincha','Quito',''],['Hacienda Hostería Rumipamba del Zuro','Sierra','Pichincha','Sangolquí',''],['Hostal La Suite','Sierra','Pichincha','Sangolquí',''],['Hacienda San Luis','Sierra','Pichincha','Tabacundo',''],
+      ['Hotel Sea Horse Ayangue','Costa','Santa Elena','Ayangue',''],['Playa Aventura','Costa','Santa Elena','Ayangue',''],['Hostería Farallon Dillon','Costa','Santa Elena','Ballenita',''],['Hotel Belamare','Costa','Santa Elena','La Libertad',''],['Hotel Howard Johnson Montañita','Costa','Santa Elena','Montañita',''],['Kundalini Montañita','Costa','Santa Elena','Montañita',''],['Selina','Costa','Santa Elena','Montañita',''],['Blue Bay Hotel Salinas','Costa','Santa Elena','Salinas',''],['Hotel Colón Salinas','Costa','Santa Elena','Salinas',''],['Hotel Marinero','Costa','Santa Elena','Salinas',''],
+      ['Gran Hotel Santo Domingo','Costa','Santo Domingo de los Tsáchilas','Santo Domingo',''],['Hacienda El Progreso','Costa','Santo Domingo de los Tsáchilas','Santo Domingo',''],['Hostería de Carlos Aquapark','Costa','Santo Domingo de los Tsáchilas','Santo Domingo',''],['Hotel Golden Vista','Costa','Santo Domingo de los Tsáchilas','Santo Domingo',''],['Hotel Tierra Verde','Costa','Santo Domingo de los Tsáchilas','Santo Domingo',''],['Hotel Zaracay','Costa','Santo Domingo de los Tsáchilas','Santo Domingo',''],['Mi Kasa','Costa','Santo Domingo de los Tsáchilas','Santo Domingo',''],
+      ['Green Forest Lodge','Amazonía','Sucumbíos','Cuyabeno',''],['Grand Hotel del Lago','Amazonía','Sucumbíos','Lago Agrio',''],['Suites Rey Salomon','Amazonía','Sucumbíos','Lago Agrio',''],['Grand Hotel del Lago','Amazonía','Sucumbíos','Shushufindi',''],['Hostería Amazonas','Amazonía','Sucumbíos','Shushufindi',''],
+      ['Hotel Ambato','Sierra','Tungurahua','Ambato',''],['Hotel Del Mall','Sierra','Tungurahua','Ambato',''],['Hotel Novalux','Sierra','Tungurahua','Ambato',''],['Hotel Prestige Ambato','Sierra','Tungurahua','Ambato',''],['Casa Giralda','Sierra','Tungurahua','Baños de Agua Santa',''],['Monte selva','Sierra','Tungurahua','Baños de Agua Santa',''],['Selina','Sierra','Tungurahua','Baños de Agua Santa',''],['El Cedro Soñado','Sierra','Tungurahua','Patate',''],['Guaytambos Lodge','Sierra','Tungurahua','Patate','']
+    ];
+
+    const ECUADOR_HOTELS = EC_RAW.map(([name, region, province, city, realPhotoUrl], i) => ({
+      id: `TLX-EC-${String(i + 1).padStart(3, '0')}`,
+      name,
+      region,
+      province,
+      city,
+      realPhotoUrl
+    }));
+
+    const PANAMA_HOTELS = [
+      { id: 'TLX-PA-01', name: 'Courtyard by Marriott Panamá Multiplaza Mall', city: 'Ciudad de Panamá', realPhotoUrl: '' },
+      { id: 'TLX-PA-02', name: 'Crowne Plaza Panamá', city: 'Ciudad de Panamá', realPhotoUrl: '' },
+      { id: 'TLX-PA-03', name: 'Decapolis Hotel Panamá City', city: 'Ciudad de Panamá', realPhotoUrl: '' },
+      { id: 'TLX-PA-04', name: 'Hampton by Hilton Panamá', city: 'Ciudad de Panamá', realPhotoUrl: '' },
+      { id: 'TLX-PA-05', name: 'Hilton Garden Inn Panamá City', city: 'Ciudad de Panamá', realPhotoUrl: '' },
+      { id: 'TLX-PA-06', name: 'Hotel El Panamá by Faranda Grand', city: 'Ciudad de Panamá', realPhotoUrl: '' },
+      { id: 'TLX-PA-07', name: 'Ramada Plaza Panamá', city: 'Ciudad de Panamá', realPhotoUrl: '' },
+      { id: 'TLX-PA-08', name: 'Sheraton Grand Panamá', city: 'Ciudad de Panamá', realPhotoUrl: '' },
+      { id: 'TLX-PA-09', name: 'TRYP by Wyndham Panamá', city: 'Ciudad de Panamá', realPhotoUrl: '' }
+    ];
+
+    const ALL_COUNTRIES = ['Panamá', 'Colombia', 'Perú', 'Estados Unidos', 'México', 'República Dominicana', 'Brasil', 'Argentina', 'España'];
+    const INTERNATIONAL_CHAINS = [
+      { name: 'Best Western', summary: 'Hoteles urbanos y vacacionales aliados', countries: ALL_COUNTRIES },
+      { name: 'By Hilton', summary: 'Propiedades de categoría superior y ejecutiva', countries: ALL_COUNTRIES },
+      { name: 'By Marriott', summary: 'Colección internacional de hoteles y resorts', countries: ALL_COUNTRIES },
+      { name: 'Comfort Inn', summary: 'Alojamiento cómodo con ubicación estratégica', countries: ALL_COUNTRIES },
+      { name: 'Four Points by Sheraton', summary: 'Confort moderno para viajes de placer y negocios', countries: ALL_COUNTRIES },
+      { name: 'Hampton Inn', summary: 'Hospitalidad internacional con desayuno incluido', countries: ALL_COUNTRIES },
+      { name: 'Holiday Inn', summary: 'Hoteles familiares y corporativos en destinos clave', countries: ALL_COUNTRIES },
+      { name: 'Radisson', summary: 'Estándar internacional en capitales y playas', countries: ALL_COUNTRIES },
+      { name: 'Ramada Plaza Resort', summary: 'Resorts y hoteles de descanso internacional', countries: ALL_COUNTRIES },
+      { name: 'Wyndham', summary: 'Red global de resorts y hoteles urbanos', countries: ALL_COUNTRIES }
+    ];
+
+    const CURATED_EXPERIENCES = [
+      {
+        id: 'p1',
+        badge: 'Semana Santa 2027 • Sin Visa EE. UU.',
+        priceTag: 'Desde USD $1,779',
+        duration: '9 Días / 8 Noches • 19–27 Mar 2027',
+        title: 'Crucero Grandeur of the Seas — Caribe a tus Pies',
+        subtitle: 'Panamá • Cartagena • Aruba • Curazao (UIO / GYE)',
+        image: 'https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=800&q=80',
+        highlights: ['Vuelos vía Copa Airlines + 1 noche en Panamá', '7 noches a bordo con alimentación completa e impuestos', 'Traslados aeropuerto – hotel – puerto Colón 2000'],
+        itinerary: [
+          { day: 'Día 1 (19 Mar)', title: 'Vuelo Ecuador – Panamá', desc: 'Salida desde Quito o Guayaquil hacia Ciudad de Panamá y alojamiento con desayuno.' },
+          { day: 'Días 2–8 (20–26 Mar)', title: 'Travesía Caribe Sur sin Visa EE. UU.', desc: 'Embarque en Colón 2000 visitando Cartagena de Indias, Aruba y Curazao.' },
+          { day: 'Día 9 (27 Mar)', title: 'Desembarque y Regreso', desc: 'Traslado al aeropuerto de Tocumen para vuelo de retorno.' }
+        ]
+      },
+      {
+        id: 'p2',
+        badge: 'Tarifa Preventa • Salidas Quito',
+        priceTag: 'Desde USD $2,249',
+        duration: '9 Noches • Salidas Feb a Jun',
+        title: 'Descubre la Magia de Turquía',
+        subtitle: 'Estambul • Capadocia • Pamukkale • Éfeso • Kusadasi',
+        image: 'https://images.unsplash.com/photo-1527838832700-5059252407fa?auto=format&fit=crop&w=800&q=80',
+        highlights: ['Boleto aéreo ida y vuelta desde Quito + traslados', '9 noches de alojamiento + plan de alimentación', 'Visitas guiadas según itinerario oficial'],
+        itinerary: [
+          { day: 'Días 1–3', title: 'Estambul Histórico', desc: 'Recorrido por Santa Sofía, Mezquita Azul, Gran Bazar y navegación por el Bósforo.' },
+          { day: 'Días 4–6', title: 'Valles de Capadocia', desc: 'Paisajes volcánicos, ciudades subterráneas y opción de vuelo en globo al amanecer.' },
+          { day: 'Días 7–9', title: 'Pamukkale y Éfeso', desc: 'Castillo de Algodón, ruinas de Éfeso y costa del Egeo.' }
+        ]
+      },
+      {
+        id: 'p3',
+        badge: 'Enamórate de Europa • 4 Países',
+        priceTag: 'USD $3,919',
+        duration: '18 Días • 24 Abr – 11 May 2027',
+        title: 'Gran Circuito Europeo: 4 Países y 14 Ciudades',
+        subtitle: 'París • Suiza • Venecia • Florencia • Roma • Madrid',
+        image: 'https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&fit=crop&w=800&q=80',
+        highlights: ['Salida confirmada desde Quito con circuitos panorámicos', 'París, Venecia, Alpes Suizos, Roma, Barcelona y Madrid', 'Alojamiento seleccionado, desayunos y traslados'],
+        itinerary: [
+          { day: 'Días 1–5', title: 'Francia y Suiza', desc: 'Torre Eiffel, crucero por el Sena y paisajes alpinos suizos.' },
+          { day: 'Días 6–11', title: 'Italia Clásica', desc: 'Canales de Venecia, arte en Florencia y Roma monumental.' },
+          { day: 'Días 12–18', title: 'Costa Azul y España', desc: 'Niza, Barcelona, Zaragoza y cierre en Madrid.' }
+        ]
+      },
+      {
+        id: 'p4',
+        badge: 'Fin de Año • UIO / GYE',
+        priceTag: 'Desde USD $1,039',
+        duration: '4 Noches • 30 Dic – 03 Ene',
+        title: 'Fin de Año en San Andrés Frente al Mar',
+        subtitle: 'Recibe el Año Nuevo en el Mar de los Siete Colores',
+        image: 'https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&w=800&q=80',
+        highlights: ['Boletos aéreos desde Quito o Guayaquil + traslados', '4 noches de alojamiento frente al Caribe colombiano', 'Celebración de Año Nuevo en la isla'],
+        itinerary: [
+          { day: 'Día 1', title: 'Llegada a San Andrés', desc: 'Recepción en el aeropuerto Gustavo Rojas Pinilla y traslado al hotel.' },
+          { day: 'Días 2–4', title: 'Johnny Cay y Acuario', desc: 'Días libres de playa y excursiones opcionales por el arrecife.' },
+          { day: 'Día 5', title: 'Retorno a Ecuador', desc: 'Traslado al aeropuerto para vuelo de regreso.' }
+        ]
+      },
+      {
+        id: 'p5',
+        badge: 'Escapada Nacional Fin de Año',
+        priceTag: 'USD $330 DBL/TPL',
+        duration: '2 Noches • 31 Dic – 02 Ene',
+        title: '¡Recibe el Año a lo Grande! Baños de Agua Santa',
+        subtitle: 'Con Chaucha King en Vivo • Hostería Sangay Spa',
+        image: 'https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?auto=format&fit=crop&w=800&q=80',
+        highlights: ['2 noches alojamiento (Niños 3–11 años: $270) + desayunos', 'Cena buffet Fin de Año + champagne + Chaucha King', 'DJ, cábalas, quema de Año Viejo, caldo de pata y spa'],
+        itinerary: [
+          { day: '31 Dic', title: 'Gala de Fin de Año', desc: 'Check-in en Hostería Sangay Spa, cena buffet, brindis y concierto en vivo.' },
+          { day: '01 Ene', title: 'Relax y Spa', desc: 'Acceso a áreas húmedas, piscinas y recorrido por cascadas.' },
+          { day: '02 Ene', title: 'Desayuno y Salida', desc: 'Mañana libre en Baños y retorno.' }
+        ]
+      },
+      {
+        id: 'p6',
+        badge: 'Compras & Ciudad • Quito',
+        priceTag: 'Desde USD $399',
+        duration: '5 Días • Salidas Nov y Dic',
+        title: 'Panamá Compras & Ciudad — ¡Con 3 Maletas!',
+        subtitle: 'Incluye 3 maletas de 23 kg para tus compras',
+        image: 'https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=80',
+        highlights: ['Boleto aéreo Quito – Panamá con 3 maletas de 23 kg', '4 noches de alojamiento con desayunos + traslados', 'Tours de compras y visita al Canal de Panamá'],
+        itinerary: [
+          { day: 'Día 1', title: 'Quito – Ciudad de Panamá', desc: 'Traslado aeropuerto Tocumen – hotel seleccionado.' },
+          { day: 'Días 2–4', title: 'Albrook Mall, Multiplaza y Canal', desc: 'Traslados a centros comerciales y recorrido por Casco Antiguo.' },
+          { day: 'Día 5', title: 'Regreso con 3 Maletas', desc: 'Traslado al aeropuerto con equipaje incluido.' }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 5. LÓGICA DEL BUSCADOR DE HOTELES BAJO DEMANDA (OCULTO POR DEFECTO)
+    // =========================================================================
+    const REGION_FALLBACK_PHOTOS = {
+      'Sierra': [
+        'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=520&q=70',
+        'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=520&q=70',
+        'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=520&q=70'
+      ],
+      'Costa': [
+        'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=520&q=70',
+        'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?auto=format&fit=crop&w=520&q=70',
+        'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=520&q=70'
+      ],
+      'Amazonía': [
+        'https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=520&q=70',
+        'https://images.unsplash.com/photo-1587061949409-02df41d5e562?auto=format&fit=crop&w=520&q=70'
+      ],
+      'Galápagos': [
+        'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=520&q=70',
+        'https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&w=520&q=70'
+      ],
+      'Panamá': [
+        'https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=520&q=70',
+        'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=520&q=70'
+      ],
+      'Global': [
+        'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=520&q=70',
+        'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=520&q=70'
+      ]
+    };
+
+    function getHotelCardImage(region, idx, realPhotoUrl) {
+      if (realPhotoUrl && realPhotoUrl.startsWith('http')) return realPhotoUrl;
+      const pool = REGION_FALLBACK_PHOTOS[region] || REGION_FALLBACK_PHOTOS.Global;
+      return pool[idx % pool.length];
+    }
+
+    let dirMode = 'ecuador';
+
+    function jumpToDirectoryMode(mode) {
+      switchDirectoryMode(mode);
+      document.getElementById('buscador-hoteles').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function switchDirectoryMode(mode) {
+      dirMode = mode;
+      const btnEc = document.getElementById('btnModeEcuador');
+      const btnWd = document.getElementById('btnModeWorld');
+      btnEc.className = mode === 'ecuador'
+        ? 'px-4 py-2 rounded-lg text-xs font-bold bg-navyDeep text-white transition-all'
+        : 'px-4 py-2 rounded-lg text-xs font-semibold text-slateWarm hover:text-navyDeep transition-all';
+      btnWd.className = mode === 'world'
+        ? 'px-4 py-2 rounded-lg text-xs font-bold bg-navyDeep text-white transition-all'
+        : 'px-4 py-2 rounded-lg text-xs font-semibold text-slateWarm hover:text-navyDeep transition-all';
+
+      document.getElementById('ecRegWrap').classList.toggle('hidden', mode !== 'ecuador');
+      document.getElementById('ecProvWrap').classList.toggle('hidden', mode !== 'ecuador');
+      document.getElementById('wdCountryWrap').classList.toggle('hidden', mode !== 'world');
+      resetActiveDirectoryFilters();
+    }
+
+    function onEcuadorRegionSelect() {
+      const reg = document.getElementById('ecRegionSelect').value;
+      const provs = Array.from(new Set(ECUADOR_HOTELS.filter(h => !reg || reg === 'ALL' || h.region === reg).map(h => h.province))).sort((a, b) => a.localeCompare(b, 'es'));
+      const sel = document.getElementById('ecProvinceSelect');
+      sel.innerHTML = '<option value="ALL">Todas las Provincias</option>' + provs.map(p => `<option value="${p}">${p}</option>`).join('');
+      updateDirectoryView();
+    }
+
+    function quickDirectoryFilter(mode, val) {
+      switchDirectoryMode(mode);
+      if (mode === 'ecuador') {
+        document.getElementById('ecRegionSelect').value = val;
+        onEcuadorRegionSelect();
+      } else {
+        document.getElementById('worldCountrySelect').value = val;
+        updateDirectoryView();
+      }
+    }
+
+    function forceShowAllDirectory() {
+      if (dirMode === 'ecuador' && !document.getElementById('ecRegionSelect').value) {
+        document.getElementById('ecRegionSelect').value = 'ALL';
+      }
+      if (dirMode === 'world' && !document.getElementById('worldCountrySelect').value) {
+        document.getElementById('worldCountrySelect').value = 'ALL';
+      }
+      updateDirectoryView();
+    }
+
+    function resetActiveDirectoryFilters() {
+      document.getElementById('ecRegionSelect').value = '';
+      document.getElementById('ecProvinceSelect').value = 'ALL';
+      document.getElementById('worldCountrySelect').value = '';
+      document.getElementById('hotelKeywordInput').value = '';
+      document.getElementById('directoryResultsPanel').classList.add('hidden');
+      document.getElementById('btnClearDirectory').classList.add('hidden');
+    }
+
+    function normalizeText(str) {
+      return (str || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    }
+
+    function updateDirectoryView() {
+      const kwNorm = normalizeText(document.getElementById('hotelKeywordInput').value);
+      const reg = document.getElementById('ecRegionSelect').value;
+      const prov = document.getElementById('ecProvinceSelect').value;
+      const country = document.getElementById('worldCountrySelect').value;
+
+      const hasFilter = dirMode === 'ecuador'
+        ? (Boolean(reg) || prov !== 'ALL' || Boolean(kwNorm))
+        : (Boolean(country) || Boolean(kwNorm));
+
+      const panel = document.getElementById('directoryResultsPanel');
+      const btnClear = document.getElementById('btnClearDirectory');
+      const cardsContainer = document.getElementById('alliedHotelsCardsContainer');
+      const heading = document.getElementById('resultsHeading');
+
+      if (!hasFilter) {
+        panel.classList.add('hidden');
+        btnClear.classList.add('hidden');
+        return;
+      }
+
+      panel.classList.remove('hidden');
+      btnClear.classList.remove('hidden');
+
+      if (dirMode === 'ecuador') {
+        const filtered = ECUADOR_HOTELS.filter(h =>
+          (!reg || reg === 'ALL' || h.region === reg) &&
+          (prov === 'ALL' || h.province === prov) &&
+          (!kwNorm || normalizeText(h.name).includes(kwNorm) || normalizeText(h.city).includes(kwNorm) || normalizeText(h.province).includes(kwNorm))
+        );
+        heading.textContent = `Hoteles Aliados en Ecuador (${filtered.length} resultados)`;
+        cardsContainer.innerHTML = filtered.length
+          ? filtered.map((h, idx) => {
+              const photoUrl = getHotelCardImage(h.region, idx, h.realPhotoUrl);
+              return `
+              <div class="boutique-card rounded-2xl overflow-hidden flex flex-col justify-between">
+                <div>
+                  <div class="relative h-36 bg-navyDeep overflow-hidden">
+                    <img src="${photoUrl}" alt="${h.name}" loading="lazy" decoding="async" class="w-full h-full object-cover" />
+                    <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-navyDeep/90 text-white text-[10px] font-bold">${h.region} • ${h.province}</span>
+                  </div>
+                  <div class="p-4 pb-2">
+                    <span class="text-[10px] font-bold uppercase text-oceanBlue">${h.city}</span>
+                    <h4 class="font-serif text-base font-bold text-navyDeep mt-0.5">${h.name}</h4>
+                  </div>
+                </div>
+                <div class="px-4 pb-4 pt-2">
+                  <button onclick="openWhatsAppSafe('Hola Travel Luxusss, consulto disponibilidad en ${h.name} (${h.city}, ${h.province}).')" class="w-full py-2 rounded-xl btn-champagne text-xs">
+                    Consultar Disponibilidad
+                  </button>
+                </div>
+              </div>
+            `;
+            }).join('')
+          : `<p class="text-sm text-slateWarm col-span-full py-4">No se encontraron hoteles para tu búsqueda. Intenta con otra provincia o palabra clave.</p>`;
+      } else {
+        const pa = (!country || country === 'ALL' || country === 'Panamá')
+          ? PANAMA_HOTELS.filter(h => !kwNorm || normalizeText(h.name).includes(kwNorm) || normalizeText('panamá').includes(kwNorm))
+          : [];
+        const ch = INTERNATIONAL_CHAINS.filter(c => !kwNorm || normalizeText(c.name).includes(kwNorm) || normalizeText(country).includes(kwNorm));
+        heading.textContent = `Destinos Internacionales (${pa.length + ch.length} resultados)`;
+        cardsContainer.innerHTML = [
+          ...pa.map((h, idx) => {
+            const photoUrl = getHotelCardImage('Panamá', idx, h.realPhotoUrl);
+            return `
+              <div class="boutique-card rounded-2xl overflow-hidden flex flex-col justify-between">
+                <div>
+                  <div class="relative h-36 bg-navyDeep overflow-hidden">
+                    <img src="${photoUrl}" alt="${h.name}" loading="lazy" decoding="async" class="w-full h-full object-cover" />
+                    <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-navyDeep/90 text-white text-[10px] font-bold">🇵🇦 Ciudad de Panamá</span>
+                  </div>
+                  <div class="p-4 pb-2">
+                    <span class="text-[10px] font-bold uppercase text-oceanBlue">Hotel Afiliado</span>
+                    <h4 class="font-serif text-base font-bold text-navyDeep mt-0.5">${h.name}</h4>
+                  </div>
+                </div>
+                <div class="px-4 pb-4 pt-2">
+                  <button onclick="openWhatsAppSafe('Hola Travel Luxusss, consulto disponibilidad en ${h.name} (Ciudad de Panamá).')" class="w-full py-2 rounded-xl btn-champagne text-xs">
+                    Consultar Disponibilidad
+                  </button>
+                </div>
+              </div>
+            `;
+          }),
+          ...ch.map((c, idx) => {
+            const photoUrl = getHotelCardImage('Global', idx, '');
+            const destLabel = country && country !== 'ALL' ? country : 'destino internacional';
+            return `
+              <div class="boutique-card rounded-2xl overflow-hidden flex flex-col justify-between bg-ivory/60">
+                <div>
+                  <div class="relative h-36 bg-navyDeep overflow-hidden">
+                    <img src="${photoUrl}" alt="${c.name}" loading="lazy" decoding="async" class="w-full h-full object-cover" />
+                    <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-amberWarm text-navyDeep text-[10px] font-bold">Cadena Global</span>
+                  </div>
+                  <div class="p-4 pb-2">
+                    <span class="text-[10px] font-bold uppercase text-amberWarm">Convenio Internacional</span>
+                    <h4 class="font-serif text-base font-bold text-navyDeep mt-0.5">${c.name}</h4>
+                    <p class="text-[11px] text-slateWarm mt-1">${c.summary}</p>
+                  </div>
+                </div>
+                <div class="px-4 pb-4 pt-2">
+                  <button onclick="openWhatsAppSafe('Hola Travel Luxusss, consulto sedes participantes de ${c.name} en ${destLabel}.')" class="w-full py-2 rounded-xl btn-editorial-outline text-xs">
+                    Consultar Sede
+                  </button>
+                </div>
+              </div>
+            `;
+          })
+        ].join('');
+      }
+    }
+
+    // =========================================================================
+    // 6. PROMOCIONES OFICIALES DE PAQUETES Y MODAL DE ITINERARIO
+    // =========================================================================
+    function renderCuratedExperiences() {
+      const grid = document.getElementById('curatedExperiencesGrid');
+      if (!grid) return;
+
+      grid.innerHTML = CURATED_EXPERIENCES.map(pkg => {
+        const waMsg = encodeURIComponent(`Hola Travel Luxusss, me interesa la promoción "${pkg.title}" (${pkg.duration} • ${pkg.priceTag}).`);
+        return `
+          <article class="boutique-card rounded-3xl overflow-hidden flex flex-col justify-between group">
+            <div>
+              <div class="relative h-56 overflow-hidden bg-sandLight">
+                <img
+                  src="${pkg.image}"
+                  alt="${pkg.title}"
+                  onerror="this.src='https://placehold.co/800x500/162436/C5A059?text=Travel+Luxusss'"
+                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/75 via-transparent to-charcoal/20"></div>
+                <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/95 text-charcoal text-[10px] font-bold shadow-sm">
+                  ${pkg.badge}
+                </span>
+                <span class="absolute bottom-3.5 right-3.5 px-3.5 py-1.5 rounded-xl bg-champagne text-white text-xs font-bold shadow-md">
+                  ${pkg.priceTag}
+                </span>
+              </div>
+
+              <div class="p-6">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-bronzeGold block">
+                  ${pkg.duration}
+                </span>
+                <h3 class="font-serif text-xl font-bold text-charcoal mt-1 leading-snug group-hover:text-bronzeGold transition-colors">
+                  ${pkg.title}
+                </h3>
+                <p class="text-xs text-slateWarm mt-1.5 font-medium">
+                  ${pkg.subtitle}
+                </p>
+
+                <ul class="mt-4 pt-4 border-t border-stoneBorder space-y-2">
+                  ${pkg.highlights.map(item => `
+                    <li class="text-xs text-slateWarm flex items-start gap-2">
+                      <i class="ph-fill ph-check-circle text-sageEmerald text-sm mt-0.5 flex-shrink-0"></i>
+                      <span>${item}</span>
+                    </li>
+                  `).join('')}
+                </ul>
+              </div>
+            </div>
+
+            <div class="px-6 pb-6 pt-3 border-t border-stoneBorder bg-ivory/40 grid grid-cols-2 gap-2.5">
+              <button onclick="openItineraryModal('${pkg.id}')" class="py-2.5 px-3 rounded-xl text-xs btn-editorial-outline flex items-center justify-center gap-1.5">
+                <i class="ph-bold ph-list-bullets"></i>
+                <span>Ver Itinerario</span>
+              </button>
+              <a href="https://wa.me/${WHATSAPP_PHONE}?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl text-xs btn-champagne flex items-center justify-center gap-1.5">
+                <i class="ph-fill ph-whatsapp-logo text-sm"></i>
+                <span>Reservar</span>
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openItineraryModal(pkgId) {
+      const pkg = CURATED_EXPERIENCES.find(p => p.id === pkgId);
+      if (!pkg) return;
+
+      const waMsg = encodeURIComponent(`Hola Travel Luxusss, solicito cotización y cupos para "${pkg.title}" (${pkg.duration} • ${pkg.priceTag}).`);
+      const body = document.getElementById('itineraryModalBody');
+      body.innerHTML = `
+        <div class="relative h-56 sm:h-64 overflow-hidden">
+          <img src="${pkg.image}" alt="${pkg.title}" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/35 to-transparent"></div>
+          <div class="absolute bottom-5 inset-x-6 text-white">
+            <span class="inline-block px-3 py-1 rounded-full bg-champagne text-white text-[10px] font-bold uppercase tracking-wider mb-2">
+              ${pkg.badge} • ${pkg.priceTag}
+            </span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold leading-tight">${pkg.title}</h3>
+            <p class="text-xs sm:text-sm text-white/85 mt-1">${pkg.subtitle}</p>
+          </div>
+        </div>
+
+        <div class="p-6 sm:p-8 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-bronzeGold block mb-3">Lo que incluye el programa</span>
+            <ul class="space-y-2 bg-ivory p-4 rounded-2xl border border-stoneBorder">
+              ${pkg.highlights.map(h => `
+                <li class="text-xs sm:text-sm text-charcoal flex items-start gap-2.5">
+                  <i class="ph-fill ph-check-circle text-sageEmerald text-base mt-0.5 flex-shrink-0"></i>
+                  <span>${h}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-bronzeGold block mb-3">Resumen de Itinerario</span>
+            <div class="space-y-3">
+              ${pkg.itinerary.map(step => `
+                <div class="p-4 rounded-2xl border border-stoneBorder bg-white">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-champagne block">${step.day}</span>
+                  <h4 class="font-serif text-base font-bold text-charcoal mt-0.5">${step.title}</h4>
+                  <p class="text-xs text-slateWarm mt-1 leading-relaxed">${step.desc}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="pt-2 flex flex-col sm:flex-row gap-3">
+            <a href="https://wa.me/${WHATSAPP_PHONE}?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="flex-1 py-3.5 px-5 rounded-2xl btn-champagne text-xs sm:text-sm flex items-center justify-center gap-2">
+              <i class="ph-fill ph-whatsapp-logo text-lg"></i>
+              <span>Consultar Cupos y Reservar por WhatsApp</span>
+            </a>
+            <button onclick="closeModal('itineraryModal')" class="py-3.5 px-5 rounded-2xl btn-editorial-outline text-xs sm:text-sm">
+              Cerrar
+            </button>
+          </div>
+        </div>
+      `;
+
+      const modal = document.getElementById('itineraryModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    // =========================================================================
+    // 7. VISOR DE REVISTA DIGITAL (EDICIÓN DICIEMBRE 2026)
+    // =========================================================================
+    // 7. VISOR DIGITAL PÁGINA POR PÁGINA (EDICIÓN DICIEMBRE 2026)
+    // =========================================================================
+    const INLINE_MAG_PAGES = [
+      { pg: 'Pág. 01 • Portada', sec: 'EDICIÓN INTERNACIONAL • DICIEMBRE 2026', title: 'El mundo por agua', sub: 'Del Bósforo al Caribe, nueve destinos y un crucero.', img: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80', body: 'Especial de viajes de Travel Luxusss — La Alegría de Viajar. Un recorrido editorial por Estambul, Capadocia, Panamá, Medellín, Punta Cana, San Andrés, Cartagena, Aruba, Curazao, Orlando y el Crucero sin visa de EE. UU. para Semana Santa 2027.', note: 'Edición digital interactiva • 40 páginas.' },
+      { pg: 'Pág. 02–03 • Sumario & Carta Editorial', sec: 'CARTA DE DICIEMBRE', title: 'Viajar siguiendo el agua', sub: 'Guía de lectura • Diciembre 2026', img: 'https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=900&q=80', body: 'En Estambul, un ferry cruza de un continente a otro. En Panamá, una esclusa levanta un barco. En Curazao, un puente entero se aparta para dejarlo pasar. Este diciembre seguimos ese hilo por nueve destinos y cerramos en cubierta con salida desde Ecuador para Semana Santa.', note: 'Sumario: Turquía (04), Panamá (06), Medellín (08), Punta Cana (10), San Andrés (12), Cartagena (14), Aruba (16), Curazao (18), Orlando (20), Crucero (22).' },
+      { pg: 'Pág. 04–05 • Turquía', sec: 'TURQUÍA / PASAPORTE INTERNACIONAL', title: 'El cielo de Capadocia y un té frente al Bósforo', sub: 'Estambul & Capadocia', img: 'https://images.unsplash.com/photo-1527838832700-5059252407fa?auto=format&fit=crop&w=900&q=80', body: 'Al amanecer, los globos dibujan otra escala sobre las laderas de Capadocia. En Ortaköy se puede seguir el movimiento del estrecho desde una mesa frente a la mezquita mientras los barcos cruzan entre Europa y Asia.', note: 'Nota de viaje: Para volar en globo, deja margen en el itinerario pues la operación depende del clima.' },
+      { pg: 'Pág. 06–07 • Panamá', sec: 'PANAMÁ / CENTROAMÉRICA', title: 'Dos orillas y un canal: la paciencia de una esclusa', sub: 'Casco Antiguo & Miraflores', img: 'https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=900&q=80', body: 'En Ciudad de Panamá, un paseo empieza entre balcones del Casco Antiguo y acaba en Miraflores frente a un barco que atraviesa el continente mientras cambia el nivel del agua en las esclusas.', note: 'Nota de viaje: Consulta el tránsito previsto antes de escoger la hora de visita a Miraflores.' },
+      { pg: 'Pág. 08–09 • Medellín', sec: 'MEDELLÍN / COLOMBIA', title: 'Medellín desde el aire y esculturas a pie de calle', sub: 'Metrocable & Plaza Botero', img: 'https://images.unsplash.com/photo-1599423300746-b62533397364?auto=format&fit=crop&w=900&q=80', body: 'Las cabinas del Metrocable suben por la ladera revelando cómo se conectan los barrios en la montaña. En Plaza Botero, el tamaño de las esculturas cambia al caminar entre ellas.', note: 'Nota de viaje: Dedica tiempos distintos al centro histórico y a las laderas.' },
+      { pg: 'Pág. 10–11 • Punta Cana', sec: 'PUNTA CANA / REPÚBLICA DOMINICANA', title: 'La orilla de Bávaro: el hotel marca el ritmo', sub: 'Costa Oriental Dominicana', img: 'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80', body: 'En la costa oriental dominicana, la playa se recorre sin prisa. A primera hora las sombras de las palmeras llegan más lejos sobre la arena blanca.', note: 'Nota de viaje: Al cotizar, confirma el régimen de comidas, categorías de habitación y traslados.' },
+      { pg: 'Pág. 12–13 • San Andrés', sec: 'SAN ANDRÉS / COLOMBIA INSULAR', title: 'El color del arrecife y una mañana en Johnny Cay', sub: 'Mar de los Siete Colores', img: 'https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&w=900&q=80', body: 'Desde San Andrés, mirar el mar es mirar varios colores al mismo tiempo. Johnny Cay se reconoce por su corona de palmeras mientras la lancha cruza bancos de arena y aguas profundas.', note: 'Nota de viaje: Confirma la apertura del cayo y las condiciones de navegación el día de salida.' },
+      { pg: 'Pág. 14–15 • Cartagena', sec: 'CARTAGENA / COLOMBIA', title: 'La ciudad de los balcones: del Reloj a Getsemaní', sub: 'Recinto Amurallado & Plazuela del Pozo', img: 'https://images.unsplash.com/photo-1583531352515-8884af319dc1?auto=format&fit=crop&w=900&q=80', body: 'La Torre del Reloj da entrada al recinto amurallado con balcones de madera sobre calles estrechas. Al final de la tarde, Getsemaní y la Plazuela del Pozo invitan a detenerse.', note: 'Nota de viaje: Sal temprano para fotografiar las fachadas y vuelve a la misma esquina al atardecer.' },
+      { pg: 'Pág. 16–17 • Aruba', sec: 'ARUBA / CARIBE NEERLANDÉS', title: 'Donde sopla el alisio: una isla en dos tiempos', sub: 'Eagle Beach & Oranjestad', img: 'https://images.unsplash.com/photo-1580541631950-7282082b53ce?auto=format&fit=crop&w=900&q=80', body: 'En Eagle Beach, los árboles dividivi inclinados recuerdan la brisa constante del alisio. Por la tarde, Oranjestad despliega las fachadas coloridas junto al borde del puerto.', note: 'Nota de viaje: Si llegas en escala de crucero, acuerda el transporte de vuelta antes de ir a la playa.' },
+      { pg: 'Pág. 18–19 • Curazao', sec: 'CURAZAO / CARIBE NEERLANDÉS', title: 'La ciudad que flota y un puente que se mueve', sub: 'Willemstad • Punda & Otrobanda', img: 'https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=900&q=80', body: 'El puente de la Reina Emma une Punda y Otrobanda sobre pontones: para dejar pasar un barco, toda la pasarela gira y el agua ocupa por un rato el camino frente a Handelskade.', note: 'Nota de viaje: Deja tiempo extra para las aperturas del puente si regresas al barco.' },
+      { pg: 'Pág. 20–21 • Orlando', sec: 'ORLANDO / ESTADOS UNIDOS', title: 'Orlando más allá del parque: Lake Eola', sub: 'Parques Temáticos & Downtown', img: 'https://images.unsplash.com/photo-1575089976121-8ed7b2a54265?auto=format&fit=crop&w=900&q=80', body: 'Una montaña rusa y una vuelta a pie por Lake Eola caben en el mismo viaje. En el centro de Orlando, el paseo junto al lago ofrece un respiro tras las jornadas de parques.', note: 'Nota de viaje: Cotiza alojamiento, entradas y transporte por separado para optimizar el itinerario.' },
+      { pg: 'Pág. 22–24 • Crucero Semana Santa 2027', sec: 'PROGRAMA DESDE ECUADOR • 19–27 MARZO 2027', title: 'Caribe sin visa de EE. UU. — Grandeur of the Seas', sub: '9 días / 8 noches • Desde USD $1,779', img: 'https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=900&q=80', body: 'Vuelas de Quito a Panamá con Copa (19 de marzo), con 1 noche de hotel, desayuno y traslados a Colón 2000. El 20 embarcas 7 noches en el Grandeur of the Seas visitando Cartagena, Aruba y Curazao.', note: 'Salida publicada por Royal Caribbean. El itinerario no pasa por Estados Unidos.' },
+      { pg: 'Pág. 25–39 • Directorio Hotelero', sec: 'GUÍA DE ALOJAMIENTO OFICIAL', title: '168 Hoteles en Ecuador + Panamá y Cadenas Globales', sub: 'Consulta la red completa en el buscador superior', img: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80', body: 'Esta edición incluye el inventario completo de 168 alojamientos aliados en las 4 regiones del Ecuador, 9 hoteles afiliados en Ciudad de Panamá y 10 cadenas hoteleras internacionales.', note: 'Disponibles para consulta inmediata en la sección Directorio de Hoteles Aliados de esta página.' },
+      { pg: 'Pág. 40 • Contraportada & Reservas', sec: 'TRAVEL LUXUSSS • LA ALEGRÍA DE VIAJAR', title: 'Conversemos de tu próximo viaje', sub: 'Atención personalizada para socios y viajeros', img: 'https://images.unsplash.com/photo-1527838832700-5059252407fa?auto=format&fit=crop&w=900&q=80', body: 'Cuéntanos desde dónde sales, en qué fechas puedes viajar y cuántas personas te acompañan. Nuestro equipo de reservas cotizará tu ruta a medida.', note: 'WhatsApp: +593 97 932 2341 • reservas@travelluxusss.com • Av. 12 de Octubre y Colón, Edif. Boreal Of. 402.' }
+    ];
+
+    let curInlineMag = 0;
+
+    function renderInlineMagPage() {
+      const p = INLINE_MAG_PAGES[curInlineMag];
+      const box = document.getElementById('inlineMagSpreadContainer');
+      const ind = document.getElementById('inlineMagPageIndicator');
+      const sel = document.getElementById('inlineMagPageSelect');
+      const dots = document.getElementById('inlineMagDots');
+      if (!box) return;
+
+      if (ind) ind.textContent = `${p.pg} (${curInlineMag + 1} de ${INLINE_MAG_PAGES.length})`;
+      if (sel) sel.value = String(curInlineMag);
+      const prevBtn = document.getElementById('btnInlineMagPrev');
+      const nextBtn = document.getElementById('btnInlineMagNext');
+      if (prevBtn) prevBtn.disabled = curInlineMag === 0;
+      if (nextBtn) nextBtn.disabled = curInlineMag === INLINE_MAG_PAGES.length - 1;
+      if (dots) {
+        dots.innerHTML = INLINE_MAG_PAGES.map((_, i) => `<button onclick="goToInlineMagPage(${i})" class="h-2 rounded-full transition-all ${i === curInlineMag ? 'w-6 bg-champagne' : 'w-2 bg-white/30 hover:bg-white/60'}"></button>`).join('');
+      }
+
+      box.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 min-h-[460px] relative">
+          <div class="hidden lg:block pointer-events-none absolute inset-y-0 left-1/2 -translate-x-1/2 w-8 z-20" style="background:linear-gradient(90deg,rgba(0,0,0,0) 0%,rgba(22,36,54,0.14) 48%,rgba(22,36,54,0.24) 50%,rgba(22,36,54,0.12) 52%,rgba(0,0,0,0) 100%)"></div>
+          <div class="lg:col-span-6 relative min-h-[280px] lg:min-h-full bg-charcoal">
+            <img src="${p.img}" alt="${p.title}" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#162436]/90 via-[#162436]/25 to-[#162436]/35"></div>
+            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/95 text-charcoal text-[10px] font-bold uppercase tracking-wider shadow-sm">${p.pg}</span>
+            <div class="absolute bottom-6 inset-x-6 text-white">
+              <span class="text-[10px] uppercase tracking-[0.2em] text-[#F3D99B] font-bold block">${p.sec}</span>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold mt-1.5 leading-tight">${p.title}</h3>
+              <p class="text-xs text-white/75 mt-2">TRAVEL LUXUSSS / DICIEMBRE 2026</p>
+            </div>
+          </div>
+          <div class="lg:col-span-6 p-6 sm:p-10 flex flex-col justify-between bg-[#FAF8F5]">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between border-b border-stoneBorder pb-3">
+                <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-bronzeGold">Cuaderno de Viaje • La Alegría de Viajar</span>
+                <span class="font-mono text-xs text-slateWarm">Pág. ${String(curInlineMag * 2 + 1).padStart(2, '0')}–${String(curInlineMag * 2 + 2).padStart(2, '0')}</span>
+              </div>
+              <h4 class="font-serif text-xl sm:text-2xl font-bold text-charcoal">${p.sub}</h4>
+              <p class="text-sm text-slateWarm leading-relaxed">${p.body}</p>
+              <div class="p-4 rounded-2xl bg-white border border-stoneBorder">
+                <span class="text-[10px] font-bold uppercase tracking-wider text-bronzeGold block mb-1">Nota de Viaje</span>
+                <p class="text-xs text-charcoal leading-relaxed">${p.note}</p>
+              </div>
+            </div>
+            <div class="pt-6 mt-6 border-t border-stoneBorder flex flex-wrap items-center justify-between gap-3">
+              <button onclick="openWhatsAppSafe('Hola Travel Luxusss, leí ${p.title} (${p.pg}) en la Revista Digital Diciembre 2026 y deseo cotizar este destino.')" class="px-5 py-2.5 rounded-xl btn-champagne text-xs sm:text-sm flex items-center gap-2">
+                <i class="ph-fill ph-whatsapp-logo text-base"></i>
+                <span>Cotizar este destino por WhatsApp</span>
+              </button>
+              <span class="text-[11px] font-semibold text-slateWarm">Edición 40 Páginas</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function stepInlineMagPage(delta) {
+      curInlineMag = Math.max(0, Math.min(INLINE_MAG_PAGES.length - 1, curInlineMag + delta));
+      renderInlineMagPage();
+    }
+
+    function goToInlineMagPage(idx) {
+      curInlineMag = idx;
+      renderInlineMagPage();
+    }
+
+    function openMagazineModal(idx) {
+      goToInlineMagPage(idx || 0);
+      document.getElementById('revista-oficial')?.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function handleMagazineCta(actionType) {
+      closeModal('magazineModal');
+      if (actionType === 'packages') {
+        document.getElementById('promociones-paquetes').scrollIntoView({ behavior: 'smooth' });
+      } else {
+        jumpToDirectoryMode('world');
+      }
+    }
+
+    function closeModal(modalId) {
+      const modal = document.getElementById(modalId);
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('editorialToast');
+      document.getElementById('editorialToastMessage').textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__luxToastTimer);
+      window.__luxToastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 4000);
+    }
+
+    // Inicialización de toda la interfaz al cargar la página
+    document.addEventListener('DOMContentLoaded', () => {
+      const magSel = document.getElementById('inlineMagPageSelect');
+      if (magSel) {
+        magSel.innerHTML = INLINE_MAG_PAGES.map((p, i) => `<option value="${i}">${p.pg}</option>`).join('');
+      }
+      const provs = Array.from(new Set(ECUADOR_HOTELS.map(h => h.province))).sort((a, b) => a.localeCompare(b, 'es'));
+      const pSel = document.getElementById('ecProvinceSelect');
+      if (pSel) {
+        pSel.innerHTML = '<option value="ALL">Todas las Provincias</option>' + provs.map(p => `<option value="${p}">${p}</option>`).join('');
+      }
+      renderCuratedExperiences();
+      renderInlineMagPage();
+    });
+  </script>
+</body>
+</html>
